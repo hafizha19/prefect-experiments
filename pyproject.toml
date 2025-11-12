@@ -1,0 +1,12 @@
+[project]
+name = "prefect-experiments"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3.3",
+    "prefect>=3.5.0",
+    "pyarrow>=22.0.0",
+    "uvicorn[standard]>=0.38.0",
+]
